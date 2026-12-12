@@ -1,0 +1,42 @@
+# Unity .gitignore — project-zero (АРЕНА)
+
+# Unity generated — never commit
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+
+# Build outputs
+*.apk
+*.zip
+*.aab
+*.ipa
+build/
+gradle-export/
+local-maven/
+
+# Unity cache / crash
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+*.stackdump
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
